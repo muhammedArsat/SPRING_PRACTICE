@@ -1,0 +1,13 @@
+package com.crud.taskmanagement.dto.user;
+
+import com.crud.taskmanagement.entity.Role;
+
+import lombok.Data;
+
+@Data
+public class CreateUserRequest {
+    private String name;
+    private String email;
+    private String password;
+    private Role role;
+}
